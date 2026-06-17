@@ -1,0 +1,9 @@
+# Development / test-only dependencies for the backend services.
+#
+# The unit tests stub the PostgreSQL driver (see tests/conftest.py) and mock the
+# data-access layer, so they run with nothing more than pytest installed — no
+# database and not even psycopg are required.
+#
+#   pip install -r backend/requirements-dev.txt
+#   cd backend && python -m pytest
+pytest>=8.0
